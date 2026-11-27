@@ -660,11 +660,14 @@ body.tentang-bg {
     background-color: #ffe5ec;
 }
 
-.profile-row {
+body.tentang-bg .profile-row,
+body.tentang-bg .refleksi-row {
     display: flex;
     gap: 28px;
-    align-items: center;
+    align-items: flex-start;
     margin-bottom: 32px;
+    width: 100%;
+    max-width: 100%;
 }
 
 .hover-frame-box {
@@ -709,7 +712,12 @@ body.tentang-bg {
 }
 
 .bubble-merah-tua {
-    flex: 1;
+    flex: 1 1 auto;
+    min-width: 0;
+    width: auto;
+    height: auto;
+    max-height: none;
+    overflow: visible;
     background-color: #9e2a2b;
     color: #fff8f8;
     border-radius: 25px;
@@ -731,17 +739,21 @@ body.tentang-bg {
     font-size: 16px;
     color: #fff8f8;
     text-align: justify;
-}
-
-.refleksi-row {
-    display: flex;
-    gap: 28px;
-    align-items: center;
-    margin-bottom: 24px;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    max-height: none;
+    overflow: visible;
+    white-space: normal;
 }
 
 .bubble-biru-muda {
-    flex: 1;
+    flex: 1 1 auto;
+    min-width: 0;
+    width: auto;
+    height: auto;
+    max-height: none;
+    overflow: visible;
     background-color: #d0ebff;
     color: #1d3557;
     border-radius: 25px;
@@ -763,6 +775,12 @@ body.tentang-bg {
     font-size: 16px;
     color: #1d3557;
     text-align: justify;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    max-height: none;
+    overflow: visible;
+    white-space: normal;
 }
 
 .siswi-wrap {
@@ -846,8 +864,8 @@ body.sumber-bg {
 @media (max-width: 850px) {
     .top-section,
     .ips-middle-row,
-    .profile-row,
-    .refleksi-row,
+    body.tentang-bg .profile-row,
+    body.tentang-bg .refleksi-row,
     .sumber-row {
         flex-direction: column;
     }
